@@ -1,0 +1,7592 @@
+{
+"ref7622": {
+"addresstype": "village",
+"display_name": "Acs, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ax-les-Thermes",
+"name:fr": "Ax-les-Thermes",
+"name:ca": "Acs"
+}
+},
+"ref6242": {
+"addresstype": "village",
+"display_name": "Ascou, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ascou",
+"name:fr": "Ascou"
+}
+},
+"ref5234": {
+"addresstype": "village",
+"display_name": "Bestiac, Foix, Arieja, Occitània, França metropolitana, 09250, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Bestiac",
+"name:fr": "Bestiac"
+}
+},
+"ref6360": {
+"addresstype": "village",
+"display_name": "L’Ospitalet, Foix, Arieja, Occitània, França metropolitana, 09390, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "L'Hospitalet-près-l'Andorre",
+"name:ca": "L’Ospitalet",
+"name:fr": "L'Hospitalet-près-l'Andorre"
+}
+},
+"ref7418": {
+"addresstype": "city",
+"display_name": "Caychax-et-Senconac, Foix, Arieja, Occitània, França metropolitana, 09250, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Caychax-et-Senconac"
+}
+},
+"ref5007": {
+"addresstype": "village",
+"display_name": "Aston, Foix, Arieja, Occitània, França metropolitana, 09310, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Aston",
+"name:fr": "Aston"
+}
+},
+"ref6250": {
+"addresstype": "village",
+"display_name": "Orgeix, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Orgeix",
+"name:fr": "Orgeix"
+}
+},
+"ref5332": {
+"addresstype": "village",
+"display_name": "Sorgeat, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Sorgeat",
+"name:fr": "Sorgeat"
+}
+},
+"ref6009": {
+"addresstype": "village",
+"display_name": "Verdun, Foix, Arieja, Occitània, França metropolitana, 09310, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Verdun",
+"name:fr": "Verdun"
+}
+},
+"ref6287": {
+"addresstype": "village",
+"display_name": "Merenç, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Mérens-les-Vals",
+"name:ca": "Merenç",
+"name:fr": "Mérens-les-Vals"
+}
+},
+"ref5238": {
+"addresstype": "village",
+"display_name": "Acs, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ax-les-Thermes",
+"name:fr": "Ax-les-Thermes",
+"name:ca": "Acs"
+}
+},
+"ref6037": {
+"addresstype": "village",
+"display_name": "Appy, Foix, Arieja, Occitània, França metropolitana, 09250, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Appy",
+"name:fr": "Appy"
+}
+},
+"ref4628": {
+"addresstype": "city",
+"display_name": "Perles-et-Castelet, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Perles-et-Castelet",
+"name:fr": "Perles-et-Castelet"
+}
+},
+"ref5012": {
+"addresstype": "village",
+"display_name": "Merenç, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Mérens-les-Vals",
+"name:ca": "Merenç",
+"name:fr": "Mérens-les-Vals"
+}
+},
+"ref5906": {
+"addresstype": "village",
+"display_name": "Larrau, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64560, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Larrau",
+"name:fr": "Larrau"
+}
+},
+"ref5907": {
+"addresstype": "village",
+"display_name": "Ochagavía / Otsagabia, Pirinioak, Navarra, 31680, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ochagavía / Otsagabia"
+}
+},
+"pyr1218": {
+"addresstype": "village",
+"display_name": "Ochagavía / Otsagabia, Pirinioak, Navarra, 31680, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ochagavía / Otsagabia"
+}
+},
+"ref3757": {
+"addresstype": "village",
+"display_name": "Ochagavía / Otsagabia, Pirinioak, Navarra, 31680, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ochagavía / Otsagabia"
+}
+},
+"ref4850": {
+"addresstype": "city",
+"display_name": "Baztan, Baztan-Bidasoa, Navarra, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Baztan"
+}
+},
+"ref3758": {
+"addresstype": "village",
+"display_name": "Mendive, Baiona, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64220, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Mendive",
+"name:fr": "Mendive"
+}
+},
+"ref4084": {
+"addresstype": "village",
+"display_name": "Etxalar, Baztan-Bidasoa, Navarra, 31760, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Etxalar",
+"name:fr": "Etxalar"
+}
+},
+"ref3744": {
+"addresstype": "village",
+"display_name": "Ochagavía / Otsagabia, Pirinioak, Navarra, 31680, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ochagavía / Otsagabia"
+}
+},
+"ref3756": {
+"addresstype": "city_block",
+"display_name": "Lacarry-Arhan-Charritte-de-Haut, Zuberoa, Lacarry, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64470, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Lacarry-Arhan-Charritte-de-Haut",
+"name:fr": "Lacarry-Arhan-Charritte-de-Haut"
+}
+},
+"ref4835": {
+"addresstype": "village",
+"display_name": "Ascain, Baiona, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64310, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ascain",
+"name:fr": "Ascain"
+}
+},
+"ref6114": {
+"addresstype": "village",
+"display_name": "Sainte-Engrâce, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64560, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Sainte-Engrâce",
+"name:fr": "Sainte-Engrâce"
+}
+},
+"ref3745": {
+"addresstype": "village",
+"display_name": "Orbaizeta, Pirinioak, Navarra, 31670, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Orbaizeta"
+}
+},
+"ref4834": {
+"addresstype": "village",
+"display_name": "Ascain, Baiona, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64310, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ascain",
+"name:fr": "Ascain"
+}
+},
+"ref9753": {
+"addresstype": "village",
+"display_name": "Ostabat-Asme, Baiona, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64120, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ostabat-Asme",
+"name:fr": "Ostabat-Asme"
+}
+},
+"ref7607": {
+"addresstype": "village",
+"display_name": "Bera, Baztan-Bidasoa, Navarra, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bera",
+"name:fr": "Bera"
+}
+},
+"ref10488": {
+"addresstype": "village",
+"display_name": "Arnéguy, Baiona, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64220, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Arnéguy",
+"name:fr": "Arnéguy"
+}
+},
+"ref10487": {
+"addresstype": "village",
+"display_name": "Saint-Michel, Baiona, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64220, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Michel",
+"name:fr": "Saint-Michel"
+}
+},
+"ref10490": {
+"addresstype": "village",
+"display_name": "Luzaide / Valcarlos, Pirinioak, Navarra, 31660, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Luzaide / Valcarlos",
+"name:fr": "Luzaide"
+}
+},
+"ref6190": {
+"addresstype": "city_block",
+"display_name": "Larceveau-Arros-Cibits, Nafarroa Beherea, Xaharra, Larceveau, Baiona, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64120, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Larceveau-Arros-Cibits",
+"name:fr": "Larceveau-Arros-Cibits"
+}
+},
+"pyr1158": {
+"addresstype": "city",
+"display_name": "la Jonquera, Alt Empordà, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "la Jonquera",
+"name:ca": "la Jonquera"
+}
+},
+"ref5579": {
+"addresstype": "village",
+"display_name": "Queralbs, Ripollès, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Queralbs",
+"name:ca": "Queralbs"
+}
+},
+"ref8539": {
+"addresstype": "city",
+"display_name": "la Jonquera, Alt Empordà, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "la Jonquera",
+"name:ca": "la Jonquera"
+}
+},
+"ref6378": {
+"addresstype": "village",
+"display_name": "Maçanet de Cabrenys, Alt Empordà, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Maçanet de Cabrenys",
+"name:ca": "Maçanet de Cabrenys"
+}
+},
+"ref7242": {
+"addresstype": "city",
+"display_name": "Rabós, Alt Empordà, Girona, Catalunya, 17754, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Rabós",
+"name:ca": "Rabós"
+}
+},
+"ref10452": {
+"addresstype": "city",
+"display_name": "la Jonquera, Alt Empordà, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "la Jonquera",
+"name:ca": "la Jonquera"
+}
+},
+"pyr985": {
+"addresstype": "town",
+"display_name": "Encamp, AD200, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Encamp",
+"name:ca": "Encamp",
+"name:fr": "Encamp"
+}
+},
+"pyr967": {
+"addresstype": "municipality",
+"display_name": "Ordino, AD300, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Ordino",
+"name:ca": "Ordino"
+}
+},
+"ref5460": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"ref5444": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"pyr143": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"ref5524": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"ref5410": {
+"addresstype": "municipality",
+"display_name": "Canillo, AD100, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Canillo",
+"name:ca": "Canillo"
+}
+},
+"ref5450": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"pyr593": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"ref5459": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"ref5451": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"ref5527": {
+"addresstype": "municipality",
+"display_name": "Ordino, AD300, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Ordino",
+"name:ca": "Ordino"
+}
+},
+"pyr589": {
+"addresstype": "municipality",
+"display_name": "Canillo, AD100, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Canillo",
+"name:ca": "Canillo"
+}
+},
+"pyr301": {
+"addresstype": "municipality",
+"display_name": "Canillo, AD100, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Canillo",
+"name:ca": "Canillo"
+}
+},
+"ref5239": {
+"addresstype": "municipality",
+"display_name": "Ordino, AD300, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Ordino",
+"name:ca": "Ordino"
+}
+},
+"ref5461": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"ref5411": {
+"addresstype": "municipality",
+"display_name": "Canillo, AD100, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Canillo",
+"name:ca": "Canillo"
+}
+},
+"pyr583": {
+"addresstype": "town",
+"display_name": "La Massana, AD400, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "La Massana",
+"name:ca": "La Massana"
+}
+},
+"ref5439": {
+"addresstype": "town",
+"display_name": "Encamp, AD200, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Encamp",
+"name:ca": "Encamp",
+"name:fr": "Encamp"
+}
+},
+"ref6179": {
+"addresstype": "village",
+"display_name": "Boussenac, Sent Gironç, Arieja, Occitània, França metropolitana, 09320, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Boussenac",
+"name:fr": "Boussenac"
+}
+},
+"ref5175": {
+"addresstype": "village",
+"display_name": "Couflens, Sent Gironç, Arieja, Occitània, França metropolitana, 09140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Couflens",
+"name:fr": "Couflens"
+}
+},
+"ref5681": {
+"addresstype": "village",
+"display_name": "Santenh, Sent Gironç, Arieja, Occitània, França metropolitana, 09800, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Sentein",
+"name:ca": "Santenh",
+"name:fr": "Sentein"
+}
+},
+"ref6734": {
+"addresstype": "village",
+"display_name": "Massat, Sent Gironç, Arieja, Occitània, França metropolitana, 09320, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Massat",
+"name:fr": "Massat"
+}
+},
+"ref6999": {
+"addresstype": "village",
+"display_name": "Antras, Sent Gironç, Arieja, Occitània, França metropolitana, 09800, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Antras",
+"name:fr": "Antras"
+}
+},
+"ref7954": {
+"addresstype": "city",
+"display_name": "Bordes-Uchentein, Sent Gironç, Arieja, Occitània, França metropolitana, 09800, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Bordes-Uchentein",
+"name:fr": "Bordes-Uchentein"
+}
+},
+"ref4370": {
+"addresstype": "city",
+"display_name": "Ustou, Sent Gironç, Arieja, Occitània, França metropolitana, 09140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ustou",
+"name:fr": "Ustou"
+}
+},
+"ref7217": {
+"addresstype": "city",
+"display_name": "Ustou, Sent Gironç, Arieja, Occitània, França metropolitana, 09140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ustou",
+"name:fr": "Ustou"
+}
+},
+"ref4422": {
+"addresstype": "village",
+"display_name": "Bolquera, Prada, Pirineus Orientals, Occitània, França metropolitana, 66210, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Bolquère",
+"name:ca": "Bolquera",
+"name:fr": "Bolquère"
+}
+},
+"ref4447": {
+"addresstype": "village",
+"display_name": "Bolquera, Prada, Pirineus Orientals, Occitània, França metropolitana, 66210, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Bolquère",
+"name:ca": "Bolquera",
+"name:fr": "Bolquère"
+}
+},
+"ref4421": {
+"addresstype": "village",
+"display_name": "Bolquera, Prada, Pirineus Orientals, Occitània, França metropolitana, 66210, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Bolquère",
+"name:ca": "Bolquera",
+"name:fr": "Bolquère"
+}
+},
+"ref6677": {
+"addresstype": "village",
+"display_name": "Matamala, Prada, Pirineus Orientals, Occitània, França metropolitana, 66210, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Matemale",
+"name:ca": "Matamala",
+"name:fr": "Matemale"
+}
+},
+"ref4409": {
+"addresstype": "village",
+"display_name": "els Angles, Prada, Pirineus Orientals, Occitània, França metropolitana, 66210, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Les Angles",
+"name:ca": "els Angles",
+"name:fr": "Les Angles"
+}
+},
+"ref4410": {
+"addresstype": "village",
+"display_name": "els Angles, Prada, Pirineus Orientals, Occitània, França metropolitana, 66210, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Les Angles",
+"name:ca": "els Angles",
+"name:fr": "Les Angles"
+}
+},
+"ref9476": {
+"addresstype": "village",
+"display_name": "Matamala, Prada, Pirineus Orientals, Occitània, França metropolitana, 66210, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Matemale",
+"name:ca": "Matamala",
+"name:fr": "Matemale"
+}
+},
+"ref6050": {
+"addresstype": "village",
+"display_name": "Burgalays, Sent-Gaudenç, Alta Garona, Occitània, França metropolitana, 31440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-31",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Burgalays",
+"name:fr": "Burgalays"
+}
+},
+"ref7539": {
+"addresstype": "village",
+"display_name": "Chaum, Sent-Gaudenç, Alta Garona, Occitània, França metropolitana, 31440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-31",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Chaum",
+"name:fr": "Chaum"
+}
+},
+"ref9932": {
+"addresstype": "village",
+"display_name": "Arlos, Sent-Gaudenç, Alta Garona, Occitània, França metropolitana, 31440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-31",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Arlos",
+"name:fr": "Arlos"
+}
+},
+"ref3550": {
+"addresstype": "village",
+"display_name": "Garin, Sent-Gaudenç, Alta Garona, Occitània, França metropolitana, 31110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-31",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Garin",
+"name:fr": "Garin"
+}
+},
+"ref10753": {
+"addresstype": "city",
+"display_name": "Saint-Béat-Lez, Sent-Gaudenç, Alta Garona, Occitània, França metropolitana, 31440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-31",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Béat-Lez",
+"name:fr": "Saint-Béat-Lez"
+}
+},
+"ref6141": {
+"addresstype": "village",
+"display_name": "Eaux-Bonnes, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Eaux-Bonnes",
+"name:fr": "Eaux-Bonnes"
+}
+},
+"ref6165": {
+"addresstype": "village",
+"display_name": "Laruns, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Laruns",
+"name:fr": "Laruns"
+}
+},
+"ref9033": {
+"addresstype": "village",
+"display_name": "Arette, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64570, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Arette",
+"name:fr": "Arette"
+}
+},
+"ref6140": {
+"addresstype": "village",
+"display_name": "Eaux-Bonnes, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Eaux-Bonnes",
+"name:fr": "Eaux-Bonnes"
+}
+},
+"ref4783": {
+"addresstype": "village",
+"display_name": "Eaux-Bonnes, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Eaux-Bonnes",
+"name:fr": "Eaux-Bonnes"
+}
+},
+"ref4902": {
+"addresstype": "village",
+"display_name": "Isaba / Izaba, Pirinioak, Navarra, 31417, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Isaba / Izaba"
+}
+},
+"ref6101": {
+"addresstype": "village",
+"display_name": "Louvie-Juzon, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64260, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Louvie-Juzon",
+"name:fr": "Louvie-Juzon"
+}
+},
+"ref6102": {
+"addresstype": "village",
+"display_name": "Aste-Béon, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64260, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Aste-Béon",
+"name:fr": "Aste-Béon"
+}
+},
+"ref5062": {
+"addresstype": "village",
+"display_name": "Accous, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64490, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Accous",
+"name:fr": "Accous"
+}
+},
+"ref6105": {
+"addresstype": "village",
+"display_name": "Louvie-Juzon, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64260, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Louvie-Juzon",
+"name:fr": "Louvie-Juzon"
+}
+},
+"ref6503": {
+"addresstype": "village",
+"display_name": "Lescun, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64490, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Lescun",
+"name:fr": "Lescun"
+}
+},
+"ref6258": {
+"addresstype": "village",
+"display_name": "Laruns, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Laruns",
+"name:fr": "Laruns"
+}
+},
+"ref6103": {
+"addresstype": "village",
+"display_name": "Louvie-Juzon, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64260, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Louvie-Juzon",
+"name:fr": "Louvie-Juzon"
+}
+},
+"ref6252": {
+"addresstype": "village",
+"display_name": "Laruns, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Laruns",
+"name:fr": "Laruns"
+}
+},
+"ref6104": {
+"addresstype": "village",
+"display_name": "Béost, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Béost",
+"name:fr": "Béost"
+}
+},
+"ref3926": {
+"addresstype": "village",
+"display_name": "Agòs e Vidalòs, Argelèrs-de-Gasòst, Alts Pirineus, Occitània, França metropolitana, 65400, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Agos-Vidalos",
+"name:ca": "Agòs e Vidalòs",
+"name:fr": "Agos-Vidalos"
+}
+},
+"ref3537": {
+"addresstype": "village",
+"display_name": "Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65200, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Bagnères-de-Bigorre",
+"name:ca": "Banhèras-de-Bigòrra",
+"name:fr": "Bagnères-de-Bigorre"
+}
+},
+"ref4779": {
+"addresstype": "village",
+"display_name": "Aucun, Argelèrs-de-Gasòst, Alts Pirineus, Occitània, França metropolitana, 65400, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Aucun",
+"name:fr": "Aucun"
+}
+},
+"ref3917": {
+"addresstype": "village",
+"display_name": "Arràs, Argelèrs-de-Gasòst, Alts Pirineus, Occitània, França metropolitana, 65400, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Arras-en-Lavedan",
+"name:ca": "Arràs",
+"name:fr": "Arras-en-Lavedan"
+}
+},
+"ref5614": {
+"addresstype": "village",
+"display_name": "Ancizan, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ancizan",
+"name:fr": "Ancizan"
+}
+},
+"pyr1787": {
+"addresstype": "village",
+"display_name": "Ostèr, Argelèrs-de-Gasòst, Alts Pirineus, Occitània, França metropolitana, 65100, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ousté",
+"name:ca": "Ostèr",
+"name:fr": "Ousté"
+}
+},
+"ref6756": {
+"addresstype": "village",
+"display_name": "Gasòst, Argelèrs-de-Gasòst, Alts Pirineus, Occitània, França metropolitana, 65100, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Gazost",
+"name:ca": "Gasòst",
+"name:fr": "Gazost"
+}
+},
+"ref8771": {
+"addresstype": "village",
+"display_name": "Arbiost, Argelèrs-de-Gasòst, Alts Pirineus, Occitània, França metropolitana, 65560, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Arbéost",
+"name:ca": "Arbiost",
+"name:fr": "Arbéost"
+}
+},
+"ref5149": {
+"addresstype": "village",
+"display_name": "Astèr, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65200, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Asté",
+"name:ca": "Astèr",
+"name:fr": "Asté"
+}
+},
+"ref5596": {
+"addresstype": "village",
+"display_name": "Àdet, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Azet",
+"name:ca": "Àdet",
+"name:fr": "Azet"
+}
+},
+"ref7251": {
+"addresstype": "village",
+"display_name": "Saint-Lary-Soulan, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Lary-Soulan",
+"name:fr": "Saint-Lary-Soulan"
+}
+},
+"ref9389": {
+"addresstype": "village",
+"display_name": "Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65200, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Bagnères-de-Bigorre",
+"name:ca": "Banhèras-de-Bigòrra",
+"name:fr": "Bagnères-de-Bigorre"
+}
+},
+"ref4386": {
+"addresstype": "village",
+"display_name": "Arrens e Marçós, Argelèrs-de-Gasòst, Alts Pirineus, Occitània, França metropolitana, 65400, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Arrens-Marsous",
+"name:ca": "Arrens e Marçós",
+"name:fr": "Arrens-Marsous"
+}
+},
+"ref3532": {
+"addresstype": "village",
+"display_name": "Vièla d'Aura, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Vielle-Aure",
+"name:ca": "Vièla d'Aura",
+"name:fr": "Vielle-Aure"
+}
+},
+"ref3916": {
+"addresstype": "village",
+"display_name": "Arràs, Argelèrs-de-Gasòst, Alts Pirineus, Occitània, França metropolitana, 65400, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Arras-en-Lavedan",
+"name:ca": "Arràs",
+"name:fr": "Arras-en-Lavedan"
+}
+},
+"ref4327": {
+"addresstype": "village",
+"display_name": "Ourde, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65370, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ourde",
+"name:fr": "Ourde"
+}
+},
+"ref7252": {
+"addresstype": "village",
+"display_name": "Saint-Lary-Soulan, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Lary-Soulan",
+"name:fr": "Saint-Lary-Soulan"
+}
+},
+"pyr1404": {
+"addresstype": "village",
+"display_name": "Saint-Lary-Soulan, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Lary-Soulan",
+"name:fr": "Saint-Lary-Soulan"
+}
+},
+"ref6738": {
+"addresstype": "village",
+"display_name": "Estaing, Argelèrs-de-Gasòst, Alts Pirineus, Occitània, França metropolitana, 65400, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Estaing",
+"name:fr": "Estaing"
+}
+},
+"ref8629": {
+"addresstype": "village",
+"display_name": "Aranhoet, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Aragnouet",
+"name:ca": "Aranhoet",
+"name:fr": "Aragnouet"
+}
+},
+"ref10208": {
+"addresstype": "city",
+"display_name": "Valle de Hecho, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Valle de Hecho"
+}
+},
+"ref5869": {
+"addresstype": "village",
+"display_name": "Gistaín/Chistén, Sobrarb, Osca, Aragó, 22367, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gistaín/Chistén"
+}
+},
+"ref8374": {
+"addresstype": "city",
+"display_name": "Sallent de Gállego, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Sallent de Gállego"
+}
+},
+"ref5878": {
+"addresstype": "village",
+"display_name": "Montanui, Ribagorça, Osca, Aragó, 22487, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Montanuy / Montanui",
+"name:ca": "Montanui"
+}
+},
+"pyr1791": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"pyr1066": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr1605": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"ref5874": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"ref5876": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"ref8267": {
+"addresstype": "city",
+"display_name": "Sallent de Gállego, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Sallent de Gállego"
+}
+},
+"pyr1619": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"ref5262": {
+"addresstype": "village",
+"display_name": "Villanúa, Jacetània, Osca, Aragó, 22870, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Villanúa"
+}
+},
+"pyr731": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"ref8634": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"ref5845": {
+"addresstype": "city_district",
+"display_name": "Plan, Sobrarb, Osca, Aragó, 22366, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Plan"
+}
+},
+"ref5867": {
+"addresstype": "village",
+"display_name": "Gistaín/Chistén, Sobrarb, Osca, Aragó, 22367, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gistaín/Chistén"
+}
+},
+"ref8543": {
+"addresstype": "city_district",
+"display_name": "Sahún, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Sahún"
+}
+},
+"ref8636": {
+"addresstype": "city_district",
+"display_name": "Plan, Sobrarb, Osca, Aragó, 22366, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Plan"
+}
+},
+"pyr1544": {
+"addresstype": "village",
+"display_name": "Laspuña, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Laspuña"
+}
+},
+"ref5851": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr746": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"ref6681": {
+"addresstype": "village",
+"display_name": "Villanúa, Jacetània, Osca, Aragó, 22870, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Villanúa"
+}
+},
+"ref5865": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"pyr874": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"ref5590": {
+"addresstype": "village",
+"display_name": "Comuns, Limós, Aude, Occitània, França metropolitana, 11340, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Comus",
+"name:ca": "Comuns",
+"name:fr": "Comus"
+}
+},
+"ref5578": {
+"addresstype": "village",
+"display_name": "Bèlcaire, Limós, Aude, Occitània, França metropolitana, 11340, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Belcaire",
+"name:ca": "Bèlcaire",
+"name:fr": "Belcaire"
+}
+},
+"ref4382": {
+"addresstype": "village",
+"display_name": "La Fajòla, Limós, Aude, Occitània, França metropolitana, 11140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "La Fajolle",
+"name:ca": "La Fajòla",
+"name:fr": "La Fajolle"
+}
+},
+"ref5589": {
+"addresstype": "village",
+"display_name": "Belvís, Limós, Aude, Occitània, França metropolitana, 11340, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Belvis",
+"name:ca": "Belvís",
+"name:fr": "Belvis"
+}
+},
+"ref5137": {
+"addresstype": "village",
+"display_name": "La Fajòla, Limós, Aude, Occitània, França metropolitana, 11140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "La Fajolle",
+"name:ca": "La Fajòla",
+"name:fr": "La Fajolle"
+}
+},
+"ref5260": {
+"addresstype": "village",
+"display_name": "Prades, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Prades",
+"name:fr": "Prades"
+}
+},
+"ref5230": {
+"addresstype": "village",
+"display_name": "Merial, Limós, Aude, Occitània, França metropolitana, 11140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Mérial",
+"name:ca": "Merial",
+"name:fr": "Mérial"
+}
+},
+"ref4798": {
+"addresstype": "village",
+"display_name": "Merial, Limós, Aude, Occitània, França metropolitana, 11140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Mérial",
+"name:ca": "Merial",
+"name:fr": "Mérial"
+}
+},
+"ref4809": {
+"addresstype": "village",
+"display_name": "Belvís, Limós, Aude, Occitània, França metropolitana, 11340, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Belvis",
+"name:ca": "Belvís",
+"name:fr": "Belvis"
+}
+},
+"ref5586": {
+"addresstype": "village",
+"display_name": "Comuns, Limós, Aude, Occitània, França metropolitana, 11340, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Comus",
+"name:ca": "Comuns",
+"name:fr": "Comus"
+}
+},
+"ref4383": {
+"addresstype": "village",
+"display_name": "Merial, Limós, Aude, Occitània, França metropolitana, 11140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Mérial",
+"name:ca": "Merial",
+"name:fr": "Mérial"
+}
+},
+"ref5232": {
+"addresstype": "village",
+"display_name": "Niòrt de Saut, Limós, Aude, Occitània, França metropolitana, 11140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Niort-de-Sault",
+"name:ca": "Niòrt de Saut",
+"name:fr": "Niort-de-Sault"
+}
+},
+"ref4381": {
+"addresstype": "village",
+"display_name": "La Fajòla, Limós, Aude, Occitània, França metropolitana, 11140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "La Fajolle",
+"name:ca": "La Fajòla",
+"name:fr": "La Fajolle"
+}
+},
+"ref6198": {
+"addresstype": "village",
+"display_name": "Le Pla, Foix, Arieja, Occitània, França metropolitana, 09460, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Le Pla",
+"name:fr": "Le Pla"
+}
+},
+"ref4963": {
+"addresstype": "village",
+"display_name": "Le Bousquet, Limós, Aude, Occitània, França metropolitana, 11140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Le Bousquet",
+"name:fr": "Le Bousquet"
+}
+},
+"ref3488": {
+"addresstype": "village",
+"display_name": "Le Bousquet, Limós, Aude, Occitània, França metropolitana, 11140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Le Bousquet",
+"name:fr": "Le Bousquet"
+}
+},
+"ref4328": {
+"addresstype": "village",
+"display_name": "Quérigut, Foix, Arieja, Occitània, França metropolitana, 09460, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Quérigut",
+"name:fr": "Quérigut"
+}
+},
+"ref9158": {
+"addresstype": "village",
+"display_name": "Artigues, Foix, Arieja, Occitània, França metropolitana, 09460, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Artigues",
+"name:fr": "Artigues"
+}
+},
+"ref7932": {
+"addresstype": "village",
+"display_name": "Siguer, Foix, Arieja, Occitània, França metropolitana, 09220, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Siguer",
+"name:fr": "Siguer"
+}
+},
+"ref5676": {
+"addresstype": "village",
+"display_name": "Gourbit, Foix, Arieja, Occitània, França metropolitana, 09400, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Gourbit",
+"name:fr": "Gourbit"
+}
+},
+"ref10184": {
+"addresstype": "village",
+"display_name": "Siguer, Foix, Arieja, Occitània, França metropolitana, 09220, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Siguer",
+"name:fr": "Siguer"
+}
+},
+"ref7621": {
+"addresstype": "village",
+"display_name": "Ausat, Foix, Arieja, Occitània, França metropolitana, 09220, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Auzat",
+"name:fr": "Auzat",
+"name:ca": "Ausat"
+}
+},
+"ref5155": {
+"addresstype": "village",
+"display_name": "Lapège, Foix, Arieja, Occitània, França metropolitana, 09400, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Lapège",
+"name:fr": "Lapège"
+}
+},
+"ref3462": {
+"addresstype": "village",
+"display_name": "Tarascon-sur-Ariège, Foix, Arieja, Occitània, França metropolitana, 09400, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Tarascon-sur-Ariège",
+"name:fr": "Tarascon-sur-Ariège"
+}
+},
+"ref7927": {
+"addresstype": "village",
+"display_name": "Miglos, Foix, Arieja, Occitània, França metropolitana, 09400, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Miglos",
+"name:fr": "Miglos"
+}
+},
+"ref5002": {
+"addresstype": "village",
+"display_name": "Gestiès, Foix, Arieja, Occitània, França metropolitana, 09220, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Gestiès",
+"name:fr": "Gestiès"
+}
+},
+"ref3492": {
+"addresstype": "village",
+"display_name": "Montségur, Pamiers, Arieja, Occitània, França metropolitana, 09300, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Montségur",
+"name:fr": "Montségur"
+}
+},
+"ref5235": {
+"addresstype": "village",
+"display_name": "Sautel, Pamiers, Arieja, Occitània, França metropolitana, 09300, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Sautel",
+"name:fr": "Sautel"
+}
+},
+"ref5493": {
+"addresstype": "village",
+"display_name": "Lieurac, Pamiers, Arieja, Occitània, França metropolitana, 09300, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Lieurac",
+"name:fr": "Lieurac"
+}
+},
+"ref5236": {
+"addresstype": "village",
+"display_name": "Ilhat, Pamiers, Arieja, Occitània, França metropolitana, 09300, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ilhat",
+"name:fr": "Ilhat"
+}
+},
+"ref5173": {
+"addresstype": "village",
+"display_name": "Angostrina i Vilanova de les Escaldes, Prada, Pirineus Orientals, Occitània, França metropolitana, 66760, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Angoustrine-Villeneuve-des-Escaldes",
+"name:ca": "Angostrina i Vilanova de les Escaldes",
+"name:fr": "Angoustrine-Villeneuve-des-Escaldes"
+}
+},
+"ref4404": {
+"addresstype": "village",
+"display_name": "Font-romeu, Odelló i Vià, Prada, Pirineus Orientals, Occitània, França metropolitana, 66120, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Font-Romeu-Odeillo-Via",
+"name:ca": "Font-romeu, Odelló i Vià",
+"name:fr": "Font-Romeu-Odeillo-Via"
+}
+},
+"ref4446": {
+"addresstype": "village",
+"display_name": "Angostrina i Vilanova de les Escaldes, Prada, Pirineus Orientals, Occitània, França metropolitana, 66760, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Angoustrine-Villeneuve-des-Escaldes",
+"name:ca": "Angostrina i Vilanova de les Escaldes",
+"name:fr": "Angoustrine-Villeneuve-des-Escaldes"
+}
+},
+"ref4406": {
+"addresstype": "village",
+"display_name": "Font-romeu, Odelló i Vià, Prada, Pirineus Orientals, Occitània, França metropolitana, 66120, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Font-Romeu-Odeillo-Via",
+"name:ca": "Font-romeu, Odelló i Vià",
+"name:fr": "Font-Romeu-Odeillo-Via"
+}
+},
+"ref6362": {
+"addresstype": "village",
+"display_name": "Eina, Prada, Pirineus Orientals, Occitània, França metropolitana, 66800, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Eyne",
+"name:ca": "Eina",
+"name:fr": "Eyne"
+}
+},
+"ref6721": {
+"addresstype": "village",
+"display_name": "Font-romeu, Odelló i Vià, Prada, Pirineus Orientals, Occitània, França metropolitana, 66120, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Font-Romeu-Odeillo-Via",
+"name:ca": "Font-romeu, Odelló i Vià",
+"name:fr": "Font-Romeu-Odeillo-Via"
+}
+},
+"ref8115": {
+"addresstype": "village",
+"display_name": "Eina, Prada, Pirineus Orientals, Occitània, França metropolitana, 66800, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Eyne",
+"name:ca": "Eina",
+"name:fr": "Eyne"
+}
+},
+"ref4405": {
+"addresstype": "village",
+"display_name": "Font-romeu, Odelló i Vià, Prada, Pirineus Orientals, Occitània, França metropolitana, 66120, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Font-Romeu-Odeillo-Via",
+"name:ca": "Font-romeu, Odelló i Vià",
+"name:fr": "Font-Romeu-Odeillo-Via"
+}
+},
+"ref6298": {
+"addresstype": "village",
+"display_name": "Angostrina i Vilanova de les Escaldes, Prada, Pirineus Orientals, Occitània, França metropolitana, 66760, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Angoustrine-Villeneuve-des-Escaldes",
+"name:ca": "Angostrina i Vilanova de les Escaldes",
+"name:fr": "Angoustrine-Villeneuve-des-Escaldes"
+}
+},
+"pyr1666": {
+"addresstype": "village",
+"display_name": "Lles de Cerdanya, Cerdanya, Lleida, Catalunya, 25726, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lles de Cerdanya",
+"name:ca": "Lles de Cerdanya"
+}
+},
+"ref9938": {
+"addresstype": "village",
+"display_name": "Porta, Prada, Pirineus Orientals, Occitània, França metropolitana, 66760, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Porta",
+"name:ca": "Porta",
+"name:fr": "Porta"
+}
+},
+"ref5534": {
+"addresstype": "village",
+"display_name": "Meranges, Cerdanya, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Meranges",
+"name:ca": "Meranges"
+}
+},
+"ref9180": {
+"addresstype": "village",
+"display_name": "Angostrina i Vilanova de les Escaldes, Prada, Pirineus Orientals, Occitània, França metropolitana, 66760, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Angoustrine-Villeneuve-des-Escaldes",
+"name:ca": "Angostrina i Vilanova de les Escaldes",
+"name:fr": "Angoustrine-Villeneuve-des-Escaldes"
+}
+},
+"ref7937": {
+"addresstype": "village",
+"display_name": "Enveig, Prada, Pirineus Orientals, Occitània, França metropolitana, 66760, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Enveitg",
+"name:ca": "Enveig",
+"name:fr": "Enveitg"
+}
+},
+"ref5525": {
+"addresstype": "village",
+"display_name": "Meranges, Cerdanya, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Meranges",
+"name:ca": "Meranges"
+}
+},
+"ref6048": {
+"addresstype": "village",
+"display_name": "Rebollet, Prada, Pirineus Orientals, Occitània, França metropolitana, 66730, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Rabouillet",
+"name:ca": "Rebollet",
+"name:fr": "Rabouillet"
+}
+},
+"ref6047": {
+"addresstype": "village",
+"display_name": "Virà, Prada, Pirineus Orientals, Occitània, França metropolitana, 66220, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Vira",
+"name:ca": "Virà",
+"name:fr": "Vira"
+}
+},
+"ref5336": {
+"addresstype": "village",
+"display_name": "Campossí, Prada, Pirineus Orientals, Occitània, França metropolitana, 66730, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Campoussy",
+"name:ca": "Campossí",
+"name:fr": "Campoussy"
+}
+},
+"ref7626": {
+"addresstype": "village",
+"display_name": "Fontpedrosa, Prada, Pirineus Orientals, Occitània, França metropolitana, 66360, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Fontpédrouse",
+"name:ca": "Fontpedrosa",
+"name:fr": "Fontpédrouse"
+}
+},
+"ref5750": {
+"addresstype": "village",
+"display_name": "Castell de Vernet, Prada, Pirineus Orientals, Occitània, França metropolitana, 66820, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Casteil",
+"name:ca": "Castell de Vernet",
+"name:fr": "Casteil"
+}
+},
+"ref4398": {
+"addresstype": "city",
+"display_name": "Aiguatèbia i Talau, Prada, Pirineus Orientals, Occitània, França metropolitana, 66360, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ayguatébia-Talau",
+"name:ca": "Aiguatèbia i Talau",
+"name:fr": "Ayguatébia-Talau"
+}
+},
+"ref4397": {
+"addresstype": "city",
+"display_name": "Aiguatèbia i Talau, Prada, Pirineus Orientals, Occitània, França metropolitana, 66360, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ayguatébia-Talau",
+"name:ca": "Aiguatèbia i Talau",
+"name:fr": "Ayguatébia-Talau"
+}
+},
+"ref4399": {
+"addresstype": "city",
+"display_name": "Aiguatèbia i Talau, Prada, Pirineus Orientals, Occitània, França metropolitana, 66360, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ayguatébia-Talau",
+"name:ca": "Aiguatèbia i Talau",
+"name:fr": "Ayguatébia-Talau"
+}
+},
+"ref6577": {
+"addresstype": "village",
+"display_name": "Taurinyà, Prada, Pirineus Orientals, Occitània, França metropolitana, 66500, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Taurinya",
+"name:ca": "Taurinyà",
+"name:fr": "Taurinya"
+}
+},
+"ref4958": {
+"addresstype": "village",
+"display_name": "Noedes, Prada, Pirineus Orientals, Occitània, França metropolitana, 66500, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Nohèdes",
+"name:ca": "Noedes",
+"name:fr": "Nohèdes"
+}
+},
+"ref5291": {
+"addresstype": "village",
+"display_name": "Toès i Entrevalls, Prada, Pirineus Orientals, Occitània, França metropolitana, 66360, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Thuès-Entre-Valls",
+"name:ca": "Toès i Entrevalls",
+"name:fr": "Thuès-Entre-Valls"
+}
+},
+"ref5005": {
+"addresstype": "village",
+"display_name": "Noedes, Prada, Pirineus Orientals, Occitània, França metropolitana, 66500, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Nohèdes",
+"name:ca": "Noedes",
+"name:fr": "Nohèdes"
+}
+},
+"ref7858": {
+"addresstype": "village",
+"display_name": "Vernet, Prada, Pirineus Orientals, Occitània, França metropolitana, 66820, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Vernet-les-Bains",
+"name:ca": "Vernet",
+"name:fr": "Vernet-les-Bains"
+}
+},
+"ref5280": {
+"addresstype": "village",
+"display_name": "Escaró, Prada, Pirineus Orientals, Occitània, França metropolitana, 66360, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Escaro",
+"name:ca": "Escaró",
+"name:fr": "Escaro"
+}
+},
+"ref5047": {
+"addresstype": "village",
+"display_name": "Estoer, Prada, Pirineus Orientals, Occitània, França metropolitana, 66320, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Estoher",
+"name:ca": "Estoer",
+"name:fr": "Estoher"
+}
+},
+"ref6574": {
+"addresstype": "village",
+"display_name": "Taurinyà, Prada, Pirineus Orientals, Occitània, França metropolitana, 66500, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Taurinya",
+"name:ca": "Taurinyà",
+"name:fr": "Taurinya"
+}
+},
+"ref10432": {
+"addresstype": "village",
+"display_name": "Rodés, Prada, Pirineus Orientals, Occitània, França metropolitana, 66320, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Rodès",
+"name:ca": "Rodés",
+"name:fr": "Rodès"
+}
+},
+"ref5279": {
+"addresstype": "village",
+"display_name": "Toès i Entrevalls, Prada, Pirineus Orientals, Occitània, França metropolitana, 66360, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Thuès-Entre-Valls",
+"name:ca": "Toès i Entrevalls",
+"name:fr": "Thuès-Entre-Valls"
+}
+},
+"ref5046": {
+"addresstype": "village",
+"display_name": "Estoer, Prada, Pirineus Orientals, Occitània, França metropolitana, 66320, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Estoher",
+"name:ca": "Estoer",
+"name:fr": "Estoher"
+}
+},
+"ref8540": {
+"addresstype": "city",
+"display_name": "els Banys d'Arles i Palaldà, Ceret, Pirineus Orientals, Occitània, França metropolitana, 66110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Amélie-les-Bains-Palalda",
+"name:ca": "els Banys d'Arles i Palaldà",
+"name:fr": "Amélie-les-Bains-Palalda"
+}
+},
+"ref7249": {
+"addresstype": "village",
+"display_name": "Maçanet de Cabrenys, Alt Empordà, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Maçanet de Cabrenys",
+"name:ca": "Maçanet de Cabrenys"
+}
+},
+"ref9926": {
+"addresstype": "village",
+"display_name": "el Tec, Ceret, Pirineus Orientals, Occitània, França metropolitana, 66230, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Le Tech",
+"name:ca": "el Tec",
+"name:fr": "Le Tech"
+}
+},
+"ref8541": {
+"addresstype": "city",
+"display_name": "els Banys d'Arles i Palaldà, Ceret, Pirineus Orientals, Occitània, França metropolitana, 66110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Amélie-les-Bains-Palalda",
+"name:ca": "els Banys d'Arles i Palaldà",
+"name:fr": "Amélie-les-Bains-Palalda"
+}
+},
+"ref7162": {
+"addresstype": "village",
+"display_name": "Lladorre, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lladorre",
+"name:ca": "Lladorre"
+}
+},
+"ref5441": {
+"addresstype": "village",
+"display_name": "Lladorre, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lladorre",
+"name:ca": "Lladorre"
+}
+},
+"ref6313": {
+"addresstype": "village",
+"display_name": "Lladorre, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lladorre",
+"name:ca": "Lladorre"
+}
+},
+"ref5397": {
+"addresstype": "city",
+"display_name": "Alt Àneu, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alt Àneu",
+"name:ca": "Alt Àneu"
+}
+},
+"ref6457": {
+"addresstype": "village",
+"display_name": "Alins, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alins",
+"name:ca": "Alins"
+}
+},
+"ref4929": {
+"addresstype": "city",
+"display_name": "Alt Àneu, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alt Àneu",
+"name:ca": "Alt Àneu"
+}
+},
+"pyr656": {
+"addresstype": "village",
+"display_name": "Alins, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alins",
+"name:ca": "Alins"
+}
+},
+"pyr575": {
+"addresstype": "village",
+"display_name": "Couflens, Sent Gironç, Arieja, Occitània, França metropolitana, 09140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Couflens",
+"name:fr": "Couflens"
+}
+},
+"ref6314": {
+"addresstype": "village",
+"display_name": "Lladorre, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lladorre",
+"name:ca": "Lladorre"
+}
+},
+"ref8542": {
+"addresstype": "village",
+"display_name": "Lladorre, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lladorre",
+"name:ca": "Lladorre"
+}
+},
+"ref5283": {
+"addresstype": "village",
+"display_name": "Lladorre, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lladorre",
+"name:ca": "Lladorre"
+}
+},
+"ref5359": {
+"addresstype": "village",
+"display_name": "Lladorre, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lladorre",
+"name:ca": "Lladorre"
+}
+},
+"ref7215": {
+"addresstype": "city",
+"display_name": "Alt Àneu, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alt Àneu",
+"name:ca": "Alt Àneu"
+}
+},
+"pyr1195": {
+"addresstype": "village",
+"display_name": "la Guingueta d'Àneu, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "la Guingueta d'Àneu",
+"name:ca": "la Guingueta d'Àneu"
+}
+},
+"ref4931": {
+"addresstype": "village",
+"display_name": "Lladorre, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lladorre",
+"name:ca": "Lladorre"
+}
+},
+"pyr829": {
+"addresstype": "village",
+"display_name": "Alins, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alins",
+"name:ca": "Alins"
+}
+},
+"pyr1574": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"ref10129": {
+"addresstype": "village",
+"display_name": "Canejan, Vall d'Aran, Lleida, Catalunya, 25548, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canejan",
+"name:ca": "Canejan"
+}
+},
+"ref5881": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"pyr1576": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"ref8644": {
+"addresstype": "village",
+"display_name": "Bossòst, Vall d'Aran, Lleida, Catalunya, 25550, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bossòst",
+"name:ca": "Bossòst"
+}
+},
+"ref5883": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"pyr1575": {
+"addresstype": "village",
+"display_name": "es Bordes, Vall d'Aran, Lleida, Catalunya, 25551, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Es Bòrdes",
+"name:ca": "es Bordes"
+}
+},
+"ref5618": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"ref8647": {
+"addresstype": "village",
+"display_name": "es Bordes, Vall d'Aran, Lleida, Catalunya, 25551, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Es Bòrdes",
+"name:ca": "es Bordes"
+}
+},
+"ref8648": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"ref5393": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1117": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1800": {
+"addresstype": "village",
+"display_name": "Montanui, Ribagorça, Osca, Aragó, 22487, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Montanuy / Montanui",
+"name:ca": "Montanui"
+}
+},
+"ref7916": {
+"addresstype": "town",
+"display_name": "Pasaia, Guipúscoa, Comunitat autònoma del País Basc, 20110, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-SS",
+"ISO3166-2-lvl4": "ES-PV",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Pasaia",
+"name:fr": "Pasaia"
+}
+},
+"ref10219": {
+"addresstype": "village",
+"display_name": "Montesquiu d'Albera, Ceret, Pirineus Orientals, Occitània, França metropolitana, 66740, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Montesquieu-des-Albères",
+"name:ca": "Montesquiu d'Albera",
+"name:fr": "Montesquieu-des-Albères"
+}
+},
+"pyr1694": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr1628": {
+"addresstype": "city",
+"display_name": "Valle de Hecho, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Valle de Hecho"
+}
+},
+"pyr1733": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr5": {
+"addresstype": "town",
+"display_name": "Encamp, AD200, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Encamp",
+"name:ca": "Encamp",
+"name:fr": "Encamp"
+}
+},
+"pyr1632": {
+"addresstype": "village",
+"display_name": "Bellver de Cerdanya, Cerdanya, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bellver de Cerdanya",
+"name:ca": "Bellver de Cerdanya"
+}
+},
+"pyr1623": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr892": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr732": {
+"addresstype": "city",
+"display_name": "Alt Àneu, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alt Àneu",
+"name:ca": "Alt Àneu"
+}
+},
+"pyr789": {
+"addresstype": "city",
+"display_name": "Canfranc, Jacetània, Osca, Aragó, 22880, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canfranc"
+}
+},
+"pyr10": {
+"addresstype": "municipality",
+"display_name": "Ordino, AD300, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Ordino",
+"name:ca": "Ordino"
+}
+},
+"pyr1579": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1387": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1005": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1572": {
+"addresstype": "village",
+"display_name": "Canejan, Vall d'Aran, Lleida, Catalunya, 25548, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canejan",
+"name:ca": "Canejan"
+}
+},
+"pyr578": {
+"addresstype": "municipality",
+"display_name": "Ordino, AD300, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Ordino",
+"name:ca": "Ordino"
+}
+},
+"pyr1781": {
+"addresstype": "village",
+"display_name": "Jézeau, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65240, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Jézeau",
+"name:fr": "Jézeau"
+}
+},
+"pyr1384": {
+"addresstype": "village",
+"display_name": "Saint-Lary-Soulan, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Lary-Soulan",
+"name:fr": "Saint-Lary-Soulan"
+}
+},
+"pyr1665": {
+"addresstype": "city",
+"display_name": "el Pont de Bar, Alt Urgell, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "el Pont de Bar",
+"name:ca": "el Pont de Bar"
+}
+},
+"pyr688": {
+"addresstype": "city",
+"display_name": "Baztan, Baztan-Bidasoa, Navarra, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Baztan"
+}
+},
+"pyr787": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr860": {
+"addresstype": "village",
+"display_name": "Vilaller, Alta Ribagorça, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vilaller",
+"name:ca": "Vilaller"
+}
+},
+"pyr774": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1798": {
+"addresstype": "village",
+"display_name": "Louvie-Soubiron, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Louvie-Soubiron",
+"name:fr": "Louvie-Soubiron"
+}
+},
+"pyr1507": {
+"addresstype": "city_district",
+"display_name": "Puértolas, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Puértolas"
+}
+},
+"pyr1779": {
+"addresstype": "village",
+"display_name": "Varètja, Argelèrs-de-Gasòst, Alts Pirineus, Occitània, França metropolitana, 65120, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Barèges",
+"name:ca": "Varètja",
+"name:fr": "Barèges"
+}
+},
+"pyr1691": {
+"addresstype": "village",
+"display_name": "Aragüés del Puerto, Jacetània, Osca, Aragó, 22730, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Aragüés del Puerto"
+}
+},
+"pyr1219": {
+"addresstype": "city_district",
+"display_name": "Plan, Sobrarb, Osca, Aragó, 22366, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Plan"
+}
+},
+"pyr1763": {
+"addresstype": "village",
+"display_name": "el Port de la Selva, Alt Empordà, Girona, Catalunya, 17489, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "el Port de la Selva",
+"name:ca": "el Port de la Selva"
+}
+},
+"pyr579": {
+"addresstype": "municipality",
+"display_name": "Ordino, AD300, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Ordino",
+"name:ca": "Ordino"
+}
+},
+"pyr1686": {
+"addresstype": "city_district",
+"display_name": "Plan, Sobrarb, Osca, Aragó, 22366, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Plan"
+}
+},
+"pyr1547": {
+"addresstype": "city_district",
+"display_name": "Sahún, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Sahún"
+}
+},
+"pyr1247": {
+"addresstype": "city_district",
+"display_name": "Tella-Sin, Sobrarb, Osca, Aragó, 22364, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Tella-Sin"
+}
+},
+"pyr1378": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"pyr1131": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"pyr1573": {
+"addresstype": "city",
+"display_name": "Alt Àneu, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alt Àneu",
+"name:ca": "Alt Àneu"
+}
+},
+"pyr1363": {
+"addresstype": "village",
+"display_name": "San Juan de Plan / San Chuan de Plan, Sobrarb, Osca, Aragó, 22367, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "San Juan de Plan / San Chuan de Plan"
+}
+},
+"pyr1700": {
+"addresstype": "village",
+"display_name": "Espolla, Alt Empordà, Girona, Catalunya, 17753, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Espolla",
+"name:ca": "Espolla"
+}
+},
+"pyr1722": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr761": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr1269": {
+"addresstype": "municipality",
+"display_name": "Ordino, AD300, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Ordino",
+"name:ca": "Ordino"
+}
+},
+"pyr53": {
+"addresstype": "city",
+"display_name": "la Vall de Boí, Alta Ribagorça, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "la Vall de Boí",
+"name:ca": "la Vall de Boí"
+}
+},
+"pyr1065": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr1567": {
+"addresstype": "village",
+"display_name": "Canejan, Vall d'Aran, Lleida, Catalunya, 25548, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canejan",
+"name:ca": "Canejan"
+}
+},
+"pyr1568": {
+"addresstype": "city",
+"display_name": "Alt Àneu, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alt Àneu",
+"name:ca": "Alt Àneu"
+}
+},
+"pyr1200": {
+"addresstype": "village",
+"display_name": "Biescas, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Biescas"
+}
+},
+"pyr1608": {
+"addresstype": "village",
+"display_name": "Montanui, Ribagorça, Osca, Aragó, 22487, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Montanuy / Montanui",
+"name:ca": "Montanui"
+}
+},
+"pyr1335": {
+"addresstype": "village",
+"display_name": "Bossòst, Vall d'Aran, Lleida, Catalunya, 25550, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bossòst",
+"name:ca": "Bossòst"
+}
+},
+"pyr1675": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr1007": {
+"addresstype": "village",
+"display_name": "Montanui, Ribagorça, Osca, Aragó, 22487, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Montanuy / Montanui",
+"name:ca": "Montanui"
+}
+},
+"pyr1595": {
+"addresstype": "village",
+"display_name": "Rialb, Pallars Sobirà, Lleida, Catalunya, 25594, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Rialp",
+"name:ca": "Rialb"
+}
+},
+"pyr1020": {
+"addresstype": "village",
+"display_name": "Lés, Vall d'Aran, Lleida, Catalunya, 25540, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Les",
+"name:ca": "Lés",
+"name:fr": "Les"
+}
+},
+"pyr1510": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"pyr1662": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"pyr1756": {
+"addresstype": "city",
+"display_name": "Canfranc, Jacetània, Osca, Aragó, 22880, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canfranc"
+}
+},
+"pyr1540": {
+"addresstype": "city_district",
+"display_name": "Tella-Sin, Sobrarb, Osca, Aragó, 22364, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Tella-Sin"
+}
+},
+"pyr1596": {
+"addresstype": "town",
+"display_name": "Sort, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Sort",
+"name:ca": "Sort"
+}
+},
+"pyr1011": {
+"addresstype": "village",
+"display_name": "Ger, Cerdanya, Girona, Catalunya, 17539, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ger",
+"name:ca": "Ger"
+}
+},
+"pyr1012": {
+"addresstype": "village",
+"display_name": "Ger, Cerdanya, Girona, Catalunya, 17539, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ger",
+"name:ca": "Ger"
+}
+},
+"pyr1778": {
+"addresstype": "village",
+"display_name": "Loudenvielle, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65510, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Loudenvielle",
+"name:fr": "Loudenvielle"
+}
+},
+"pyr1676": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr79": {
+"addresstype": "village",
+"display_name": "Toses, Ripollès, Girona, Catalunya, 17536, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Toses",
+"name:ca": "Toses"
+}
+},
+"pyr1683": {
+"addresstype": "city_district",
+"display_name": "Fanlo, Sobrarb, Osca, Aragó, 22375, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Fanlo"
+}
+},
+"pyr1535": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"pyr1506": {
+"addresstype": "city_district",
+"display_name": "Puértolas, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Puértolas"
+}
+},
+"pyr1674": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr1412": {
+"addresstype": "city",
+"display_name": "Canfranc, Jacetània, Osca, Aragó, 22880, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canfranc"
+}
+},
+"pyr1009": {
+"addresstype": "village",
+"display_name": "Guils de Cerdanya, Cerdanya, Girona, Catalunya, 17528, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Guils de Cerdanya",
+"name:ca": "Guils de Cerdanya"
+}
+},
+"pyr1413": {
+"addresstype": "city",
+"display_name": "Canfranc, Jacetània, Osca, Aragó, 22880, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canfranc"
+}
+},
+"pyr1713": {
+"addresstype": "village",
+"display_name": "Vilallonga de Ter, Ripollès, Girona, Catalunya, 17869, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vilallonga de Ter",
+"name:ca": "Vilallonga de Ter"
+}
+},
+"pyr1714": {
+"addresstype": "village",
+"display_name": "Vilallonga de Ter, Ripollès, Girona, Catalunya, 17869, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vilallonga de Ter",
+"name:ca": "Vilallonga de Ter"
+}
+},
+"pyr1636": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1637": {
+"addresstype": "city",
+"display_name": "Valle de Hecho, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Valle de Hecho"
+}
+},
+"pyr1162": {
+"addresstype": "city_district",
+"display_name": "Sahún, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Sahún"
+}
+},
+"pyr1592": {
+"addresstype": "city",
+"display_name": "Soriguera, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Soriguera",
+"name:ca": "Soriguera"
+}
+},
+"pyr1476": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr859": {
+"addresstype": "village",
+"display_name": "Saint-Lary-Soulan, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Lary-Soulan",
+"name:fr": "Saint-Lary-Soulan"
+}
+},
+"pyr1101": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr1010": {
+"addresstype": "village",
+"display_name": "Enveig, Prada, Pirineus Orientals, Occitània, França metropolitana, 66760, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Enveitg",
+"name:ca": "Enveig",
+"name:fr": "Enveitg"
+}
+},
+"pyr763": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr1180": {
+"addresstype": "village",
+"display_name": "Urús, Cerdanya, Girona, Catalunya, 17538, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Urús",
+"name:ca": "Urús"
+}
+},
+"pyr1751": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr383": {
+"addresstype": "village",
+"display_name": "Setcases, Ripollès, Girona, Catalunya, 17869, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Setcases",
+"name:ca": "Setcases"
+}
+},
+"pyr1760": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr764": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr765": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr795": {
+"addresstype": "village",
+"display_name": "Villanúa, Jacetània, Osca, Aragó, 22870, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Villanúa"
+}
+},
+"pyr1625": {
+"addresstype": "village",
+"display_name": "Aísa, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Aísa"
+}
+},
+"pyr1684": {
+"addresstype": "city_district",
+"display_name": "Fanlo, Sobrarb, Osca, Aragó, 22375, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Fanlo"
+}
+},
+"pyr1626": {
+"addresstype": "village",
+"display_name": "Aragüés del Puerto, Jacetània, Osca, Aragó, 22730, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Aragüés del Puerto"
+}
+},
+"pyr1078": {
+"addresstype": "village",
+"display_name": "Gistaín/Chistén, Sobrarb, Osca, Aragó, 22367, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gistaín/Chistén"
+}
+},
+"pyr1620": {
+"addresstype": "city",
+"display_name": "Valle de Hecho, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Valle de Hecho"
+}
+},
+"pyr1643": {
+"addresstype": "city",
+"display_name": "Valle de Hecho, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Valle de Hecho"
+}
+},
+"pyr1533": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"pyr1793": {
+"addresstype": "village",
+"display_name": "Aste-Béon, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64260, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Aste-Béon",
+"name:fr": "Aste-Béon"
+}
+},
+"pyr1621": {
+"addresstype": "city",
+"display_name": "Valle de Hecho, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Valle de Hecho"
+}
+},
+"pyr1706": {
+"addresstype": "village",
+"display_name": "Toses, Ripollès, Girona, Catalunya, 17536, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Toses",
+"name:ca": "Toses"
+}
+},
+"pyr114": {
+"addresstype": "village",
+"display_name": "Orbaizeta, Pirinioak, Navarra, 31670, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Orbaizeta"
+}
+},
+"pyr696": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr581": {
+"addresstype": "town",
+"display_name": "Encamp, AD200, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Encamp",
+"name:ca": "Encamp",
+"name:fr": "Encamp"
+}
+},
+"pyr1301": {
+"addresstype": "village",
+"display_name": "Bellver de Cerdanya, Cerdanya, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bellver de Cerdanya",
+"name:ca": "Bellver de Cerdanya"
+}
+},
+"pyr582": {
+"addresstype": "municipality",
+"display_name": "Canillo, AD100, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Canillo",
+"name:ca": "Canillo"
+}
+},
+"pyr1519": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1701": {
+"addresstype": "city",
+"display_name": "la Jonquera, Alt Empordà, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "la Jonquera",
+"name:ca": "la Jonquera"
+}
+},
+"pyr1016": {
+"addresstype": "village",
+"display_name": "Canejan, Vall d'Aran, Lleida, Catalunya, 25548, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canejan",
+"name:ca": "Canejan"
+}
+},
+"pyr1517": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr658": {
+"addresstype": "village",
+"display_name": "Vilaller, Alta Ribagorça, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vilaller",
+"name:ca": "Vilaller"
+}
+},
+"pyr1788": {
+"addresstype": "village",
+"display_name": "Merenç, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Mérens-les-Vals",
+"name:ca": "Merenç",
+"name:fr": "Mérens-les-Vals"
+}
+},
+"pyr1546": {
+"addresstype": "city_district",
+"display_name": "La Fueva/A Fueba, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "La Fueva/A Fueba"
+}
+},
+"pyr1687": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1670": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr1677": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr1682": {
+"addresstype": "city_district",
+"display_name": "Fanlo, Sobrarb, Osca, Aragó, 22375, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Fanlo"
+}
+},
+"pyr1695": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr140": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"pyr1655": {
+"addresstype": "village",
+"display_name": "Setcases, Ripollès, Girona, Catalunya, 17869, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Setcases",
+"name:ca": "Setcases"
+}
+},
+"pyr1642": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1710": {
+"addresstype": "village",
+"display_name": "Queralbs, Ripollès, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Queralbs",
+"name:ca": "Queralbs"
+}
+},
+"pyr1152": {
+"addresstype": "village",
+"display_name": "Vilaller, Alta Ribagorça, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vilaller",
+"name:ca": "Vilaller"
+}
+},
+"pyr1527": {
+"addresstype": "village",
+"display_name": "Nueno, Foia d'Osca, Osca, Aragó, 22193, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Nueno"
+}
+},
+"pyr1688": {
+"addresstype": "village",
+"display_name": "Aragüés del Puerto, Jacetània, Osca, Aragó, 22730, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Aragüés del Puerto"
+}
+},
+"pyr1169": {
+"addresstype": "village",
+"display_name": "Gombrèn, Ripollès, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gombrèn",
+"name:ca": "Gombrèn"
+}
+},
+"pyr1097": {
+"addresstype": "city_district",
+"display_name": "Fanlo, Sobrarb, Osca, Aragó, 22375, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Fanlo"
+}
+},
+"pyr584": {
+"addresstype": "town",
+"display_name": "La Massana, AD400, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "La Massana",
+"name:ca": "La Massana"
+}
+},
+"pyr1612": {
+"addresstype": "village",
+"display_name": "Meranges, Cerdanya, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Meranges",
+"name:ca": "Meranges"
+}
+},
+"pyr1631": {
+"addresstype": "city",
+"display_name": "Valle de Hecho, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Valle de Hecho"
+}
+},
+"pyr1266": {
+"addresstype": "city_district",
+"display_name": "Puértolas, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Puértolas"
+}
+},
+"pyr968": {
+"addresstype": "town",
+"display_name": "La Massana, AD400, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "La Massana",
+"name:ca": "La Massana"
+}
+},
+"pyr1725": {
+"addresstype": "town",
+"display_name": "La Massana, AD400, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "La Massana",
+"name:ca": "La Massana"
+}
+},
+"pyr1630": {
+"addresstype": "village",
+"display_name": "Aragüés del Puerto, Jacetània, Osca, Aragó, 22730, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Aragüés del Puerto"
+}
+},
+"pyr1380": {
+"addresstype": "village",
+"display_name": "Gistaín/Chistén, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gistaín/Chistén"
+}
+},
+"pyr1590": {
+"addresstype": "municipality",
+"display_name": "Ordino, AD300, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Ordino",
+"name:ca": "Ordino"
+}
+},
+"pyr265": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"pyr655": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1591": {
+"addresstype": "municipality",
+"display_name": "Sant Julià de Lòria, AD600, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Sant Julià de Lòria",
+"name:ca": "Sant Julià de Lòria"
+}
+},
+"pyr1197": {
+"addresstype": "village",
+"display_name": "Queralbs, Ripollès, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Queralbs",
+"name:ca": "Queralbs"
+}
+},
+"pyr1593": {
+"addresstype": "city",
+"display_name": "Soriguera, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Soriguera",
+"name:ca": "Soriguera"
+}
+},
+"pyr1597": {
+"addresstype": "village",
+"display_name": "Villanúa, Jacetània, Osca, Aragó, 22870, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Villanúa"
+}
+},
+"pyr713": {
+"addresstype": "city_district",
+"display_name": "Fanlo, Sobrarb, Osca, Aragó, 22375, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Fanlo"
+}
+},
+"pyr1532": {
+"addresstype": "village",
+"display_name": "Biescas, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Biescas"
+}
+},
+"pyr1536": {
+"addresstype": "village",
+"display_name": "Biescas, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Biescas"
+}
+},
+"pyr1581": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1498": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"pyr1711": {
+"addresstype": "village",
+"display_name": "Queralbs, Ripollès, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Queralbs",
+"name:ca": "Queralbs"
+}
+},
+"pyr1633": {
+"addresstype": "village",
+"display_name": "Bellver de Cerdanya, Cerdanya, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bellver de Cerdanya",
+"name:ca": "Bellver de Cerdanya"
+}
+},
+"pyr1603": {
+"addresstype": "city",
+"display_name": "Comunero de Ansó y Hecho, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Comunero de Ansó y Hecho"
+}
+},
+"pyr1783": {
+"addresstype": "village",
+"display_name": "Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65200, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Bagnères-de-Bigorre",
+"name:ca": "Banhèras-de-Bigòrra",
+"name:fr": "Bagnères-de-Bigorre"
+}
+},
+"pyr1399": {
+"addresstype": "village",
+"display_name": "Saint-Lary-Soulan, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Lary-Soulan",
+"name:fr": "Saint-Lary-Soulan"
+}
+},
+"pyr1469": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"pyr1766": {
+"addresstype": "village",
+"display_name": "Montagut i Oix, Garrotxa, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Montagut i Oix",
+"name:ca": "Montagut i Oix"
+}
+},
+"pyr1040": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1549": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"pyr1186": {
+"addresstype": "city",
+"display_name": "Canfranc, Jacetània, Osca, Aragó, 22880, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canfranc"
+}
+},
+"pyr793": {
+"addresstype": "city",
+"display_name": "Canfranc, Jacetània, Osca, Aragó, 22880, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canfranc"
+}
+},
+"pyr791": {
+"addresstype": "city",
+"display_name": "Canfranc, Jacetània, Osca, Aragó, 22880, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canfranc"
+}
+},
+"pyr790": {
+"addresstype": "city",
+"display_name": "Canfranc, Jacetània, Osca, Aragó, 22880, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canfranc"
+}
+},
+"pyr1489": {
+"addresstype": "village",
+"display_name": "Gósol, Berguedà, Lleida, Catalunya, 25716, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gósol",
+"name:ca": "Gósol"
+}
+},
+"pyr1649": {
+"addresstype": "village",
+"display_name": "Ogassa, Ripollès, Girona, Catalunya, 17861, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ogassa",
+"name:ca": "Ogassa"
+}
+},
+"pyr1272": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr1598": {
+"addresstype": "village",
+"display_name": "Borau, Jacetània, Osca, Aragó, 22860, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Borau"
+}
+},
+"pyr1720": {
+"addresstype": "village",
+"display_name": "San Juan de Plan / San Chuan de Plan, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "San Juan de Plan / San Chuan de Plan"
+}
+},
+"pyr1761": {
+"addresstype": "village",
+"display_name": "Aragüés del Puerto, Jacetània, Osca, Aragó, 22730, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Aragüés del Puerto"
+}
+},
+"pyr775": {
+"addresstype": "village",
+"display_name": "Gistaín/Chistén, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gistaín/Chistén"
+}
+},
+"pyr204": {
+"addresstype": "village",
+"display_name": "Auritz / Burguete, Pirinioak, Navarra, 31640, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Auritz / Burguete",
+"name:fr": "Auritz"
+}
+},
+"pyr1640": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr888": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"pyr762": {
+"addresstype": "city_district",
+"display_name": "Sahún, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Sahún"
+}
+},
+"pyr1594": {
+"addresstype": "town",
+"display_name": "Sort, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Sort",
+"name:ca": "Sort"
+}
+},
+"pyr1786": {
+"addresstype": "village",
+"display_name": "la Pobla de Lillet, Berguedà, Barcelona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-B",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "la Pobla de Lillet",
+"name:ca": "la Pobla de Lillet"
+}
+},
+"pyr1240": {
+"addresstype": "city",
+"display_name": "la Vall de Boí, Alta Ribagorça, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "la Vall de Boí",
+"name:ca": "la Vall de Boí"
+}
+},
+"pyr1690": {
+"addresstype": "village",
+"display_name": "Aísa, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Aísa"
+}
+},
+"pyr1624": {
+"addresstype": "village",
+"display_name": "Borau, Jacetània, Osca, Aragó, 22860, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Borau"
+}
+},
+"pyr1518": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"pyr1644": {
+"addresstype": "village",
+"display_name": "Biescas, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Biescas"
+}
+},
+"pyr1554": {
+"addresstype": "city_district",
+"display_name": "Fanlo, Sobrarb, Osca, Aragó, 22375, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Fanlo"
+}
+},
+"pyr1681": {
+"addresstype": "city_district",
+"display_name": "Fanlo, Sobrarb, Osca, Aragó, 22375, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Fanlo"
+}
+},
+"pyr1790": {
+"addresstype": "village",
+"display_name": "Boutx, Sent-Gaudenç, Alta Garona, Occitània, França metropolitana, 31440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-31",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Boutx",
+"name:fr": "Boutx"
+}
+},
+"pyr1604": {
+"addresstype": "city_district",
+"display_name": "Valle de Bardají, Ribagorça, Osca, Aragó, 22451, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Valle de Bardají"
+}
+},
+"pyr1606": {
+"addresstype": "village",
+"display_name": "Gia, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Chía",
+"name:ca": "Gia"
+}
+},
+"pyr1607": {
+"addresstype": "village",
+"display_name": "Gia, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Chía",
+"name:ca": "Gia"
+}
+},
+"pyr1512": {
+"addresstype": "village",
+"display_name": "la Torre de Cabdella, Pallars Jussà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "la Torre de Cabdella",
+"name:ca": "la Torre de Cabdella"
+}
+},
+"pyr1689": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1609": {
+"addresstype": "village",
+"display_name": "Montanui, Ribagorça, Osca, Aragó, 22487, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Montanuy / Montanui",
+"name:ca": "Montanui"
+}
+},
+"pyr1721": {
+"addresstype": "village",
+"display_name": "San Juan de Plan / San Chuan de Plan, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "San Juan de Plan / San Chuan de Plan"
+}
+},
+"pyr1635": {
+"addresstype": "city",
+"display_name": "Comunero de Ansó y Hecho, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Comunero de Ansó y Hecho"
+}
+},
+"pyr1680": {
+"addresstype": "city_district",
+"display_name": "Fanlo, Sobrarb, Osca, Aragó, 22375, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Fanlo"
+}
+},
+"pyr1396": {
+"addresstype": "town",
+"display_name": "La Massana, AD400, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "La Massana",
+"name:ca": "La Massana"
+}
+},
+"pyr1385": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"pyr1651": {
+"addresstype": "village",
+"display_name": "Ogassa, Ripollès, Girona, Catalunya, 17861, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ogassa",
+"name:ca": "Ogassa"
+}
+},
+"pyr1541": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"pyr1752": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1443": {
+"addresstype": "village",
+"display_name": "Gistaín/Chistén, Sobrarb, Osca, Aragó, 22367, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gistaín/Chistén"
+}
+},
+"pyr1600": {
+"addresstype": "village",
+"display_name": "Bissaürri, Ribagorça, Osca, Aragó, 22470, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bisaurri",
+"name:ca": "Bissaürri"
+}
+},
+"pyr1017": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1503": {
+"addresstype": "city",
+"display_name": "Bierge, Somontano de Barbastre, Osca, Aragó, 22144, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bierge"
+}
+},
+"pyr1794": {
+"addresstype": "village",
+"display_name": "Louvie-Soubiron, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Louvie-Soubiron",
+"name:fr": "Louvie-Soubiron"
+}
+},
+"pyr631": {
+"addresstype": "village",
+"display_name": "Queralbs, Ripollès, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Queralbs",
+"name:ca": "Queralbs"
+}
+},
+"pyr94": {
+"addresstype": "municipality",
+"display_name": "Ordino, AD300, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Ordino",
+"name:ca": "Ordino"
+}
+},
+"pyr1520": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"pyr1088": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"pyr1629": {
+"addresstype": "village",
+"display_name": "Aragüés del Puerto, Jacetània, Osca, Aragó, 22730, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Aragüés del Puerto"
+}
+},
+"pyr1273": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr1661": {
+"addresstype": "village",
+"display_name": "Bellver de Cerdanya, Cerdanya, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bellver de Cerdanya",
+"name:ca": "Bellver de Cerdanya"
+}
+},
+"pyr1804": {
+"addresstype": "village",
+"display_name": "Ausat, Foix, Arieja, Occitània, França metropolitana, 09220, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Auzat",
+"name:fr": "Auzat",
+"name:ca": "Ausat"
+}
+},
+"pyr1639": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1542": {
+"addresstype": "village",
+"display_name": "Laspuña, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Laspuña"
+}
+},
+"pyr1693": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr1792": {
+"addresstype": "village",
+"display_name": "Aste-Béon, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64260, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Aste-Béon",
+"name:fr": "Aste-Béon"
+}
+},
+"pyr1617": {
+"addresstype": "city",
+"display_name": "Valle de Hecho, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Valle de Hecho"
+}
+},
+"pyr1526": {
+"addresstype": "village",
+"display_name": "Loporzano, Foia d'Osca, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Loporzano"
+}
+},
+"pyr1206": {
+"addresstype": "city_district",
+"display_name": "Sahún, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Sahún"
+}
+},
+"pyr1377": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"pyr1551": {
+"addresstype": "village",
+"display_name": "San Juan de Plan / San Chuan de Plan, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "San Juan de Plan / San Chuan de Plan"
+}
+},
+"pyr1185": {
+"addresstype": "city",
+"display_name": "Canfranc, Jacetània, Osca, Aragó, 22880, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canfranc"
+}
+},
+"pyr1278": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"pyr1599": {
+"addresstype": "village",
+"display_name": "Les Paüls, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Laspaúles / Les Paüls",
+"name:ca": "Les Paüls"
+}
+},
+"pyr95": {
+"addresstype": "town",
+"display_name": "La Massana, AD400, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "La Massana",
+"name:ca": "La Massana"
+}
+},
+"pyr1562": {
+"addresstype": "village",
+"display_name": "Les Paüls, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Laspaúles / Les Paüls",
+"name:ca": "Les Paüls"
+}
+},
+"pyr1548": {
+"addresstype": "city_district",
+"display_name": "Tella-Sin, Sobrarb, Osca, Aragó, 22364, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Tella-Sin"
+}
+},
+"pyr1566": {
+"addresstype": "village",
+"display_name": "Canejan, Vall d'Aran, Lleida, Catalunya, 25548, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canejan",
+"name:ca": "Canejan"
+}
+},
+"pyr1553": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"pyr1586": {
+"addresstype": "city",
+"display_name": "Vall de Cardós, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vall de Cardós",
+"name:ca": "Vall de Cardós"
+}
+},
+"pyr1080": {
+"addresstype": "city_district",
+"display_name": "Fanlo, Sobrarb, Osca, Aragó, 22375, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Fanlo"
+}
+},
+"pyr1716": {
+"addresstype": "village",
+"display_name": "Llanars, Ripollès, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Llanars",
+"name:ca": "Llanars"
+}
+},
+"pyr1641": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1410": {
+"addresstype": "city",
+"display_name": "Canfranc, Jacetània, Osca, Aragó, 22880, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canfranc"
+}
+},
+"pyr588": {
+"addresstype": "municipality",
+"display_name": "Sant Julià de Lòria, AD600, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Sant Julià de Lòria",
+"name:ca": "Sant Julià de Lòria"
+}
+},
+"pyr258": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"pyr1424": {
+"addresstype": "village",
+"display_name": "Urús, Cerdanya, Girona, Catalunya, 17538, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Urús",
+"name:ca": "Urús"
+}
+},
+"pyr1270": {
+"addresstype": "village",
+"display_name": "Saint-Lary-Soulan, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Lary-Soulan",
+"name:fr": "Saint-Lary-Soulan"
+}
+},
+"pyr1647": {
+"addresstype": "town",
+"display_name": "Samianigo, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Sabiñánigo",
+"name:ca": "Samianigo"
+}
+},
+"pyr1514": {
+"addresstype": "village",
+"display_name": "Biescas, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Biescas"
+}
+},
+"pyr1705": {
+"addresstype": "city_district",
+"display_name": "Tella-Sin, Sobrarb, Osca, Aragó, 22364, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Tella-Sin"
+}
+},
+"pyr1444": {
+"addresstype": "village",
+"display_name": "San Juan de Plan / San Chuan de Plan, Sobrarb, Osca, Aragó, 22367, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "San Juan de Plan / San Chuan de Plan"
+}
+},
+"pyr940": {
+"addresstype": "city_district",
+"display_name": "Puértolas, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Puértolas"
+}
+},
+"pyr1515": {
+"addresstype": "city",
+"display_name": "Alt Àneu, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alt Àneu",
+"name:ca": "Alt Àneu"
+}
+},
+"pyr1664": {
+"addresstype": "village",
+"display_name": "Lles de Cerdanya, Cerdanya, Lleida, Catalunya, 25726, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lles de Cerdanya",
+"name:ca": "Lles de Cerdanya"
+}
+},
+"pyr1578": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1379": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"pyr1081": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1577": {
+"addresstype": "city",
+"display_name": "Alt Àneu, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alt Àneu",
+"name:ca": "Alt Àneu"
+}
+},
+"pyr519": {
+"addresstype": "village",
+"display_name": "es Bordes, Vall d'Aran, Lleida, Catalunya, 25551, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Es Bòrdes",
+"name:ca": "es Bordes"
+}
+},
+"pyr1663": {
+"addresstype": "village",
+"display_name": "Lles de Cerdanya, Cerdanya, Lleida, Catalunya, 25726, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lles de Cerdanya",
+"name:ca": "Lles de Cerdanya"
+}
+},
+"pyr1583": {
+"addresstype": "village",
+"display_name": "Llavorsí, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Llavorsí",
+"name:ca": "Llavorsí"
+}
+},
+"pyr1668": {
+"addresstype": "village",
+"display_name": "Lles de Cerdanya, Cerdanya, Lleida, Catalunya, 25726, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lles de Cerdanya",
+"name:ca": "Lles de Cerdanya"
+}
+},
+"pyr1685": {
+"addresstype": "city_district",
+"display_name": "Sahún, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Sahún"
+}
+},
+"pyr1383": {
+"addresstype": "village",
+"display_name": "Gistaín/Chistén, Sobrarb, Osca, Aragó, 22367, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gistaín/Chistén"
+}
+},
+"pyr1456": {
+"addresstype": "village",
+"display_name": "San Juan de Plan / San Chuan de Plan, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "San Juan de Plan / San Chuan de Plan"
+}
+},
+"pyr1455": {
+"addresstype": "city_district",
+"display_name": "Plan, Sobrarb, Osca, Aragó, 22366, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Plan"
+}
+},
+"pyr1511": {
+"addresstype": "village",
+"display_name": "Espot, Pallars Sobirà, Lleida, Catalunya, 25597, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Espot",
+"name:ca": "Espot"
+}
+},
+"pyr1737": {
+"addresstype": "city",
+"display_name": "Las Peñas de Riglos, Foia d'Osca, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Las Peñas de Riglos"
+}
+},
+"pyr1539": {
+"addresstype": "village",
+"display_name": "El Pueyo de Araguás/O Pueyo d'Araguás, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "El Pueyo de Araguás/O Pueyo d'Araguás"
+}
+},
+"pyr1585": {
+"addresstype": "village",
+"display_name": "Alp, Cerdanya, Girona, Catalunya, 17538, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alp",
+"name:ca": "Alp"
+}
+},
+"pyr1584": {
+"addresstype": "village",
+"display_name": "Llavorsí, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Llavorsí",
+"name:ca": "Llavorsí"
+}
+},
+"pyr287": {
+"addresstype": "municipality",
+"display_name": "Ordino, AD300, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Ordino",
+"name:ca": "Ordino"
+}
+},
+"pyr1582": {
+"addresstype": "village",
+"display_name": "Lladorre, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lladorre",
+"name:ca": "Lladorre"
+}
+},
+"pyr1627": {
+"addresstype": "village",
+"display_name": "Aísa, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Aísa"
+}
+},
+"pyr734": {
+"addresstype": "village",
+"display_name": "Saint-Lary-Soulan, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Lary-Soulan",
+"name:fr": "Saint-Lary-Soulan"
+}
+},
+"pyr1509": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"pyr592": {
+"addresstype": "municipality",
+"display_name": "Canillo, AD100, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Canillo",
+"name:ca": "Canillo"
+}
+},
+"pyr1767": {
+"addresstype": "village",
+"display_name": "Queralbs, Ripollès, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Queralbs",
+"name:ca": "Queralbs"
+}
+},
+"pyr1782": {
+"addresstype": "city",
+"display_name": "Las Peñas de Riglos, Foia d'Osca, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Las Peñas de Riglos"
+}
+},
+"pyr1715": {
+"addresstype": "village",
+"display_name": "Molló, Ripollès, Girona, Catalunya, 17868, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Molló",
+"name:ca": "Molló"
+}
+},
+"pyr1616": {
+"addresstype": "city",
+"display_name": "Canfranc, Jacetània, Osca, Aragó, 22880, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Canfranc"
+}
+},
+"pyr1529": {
+"addresstype": "village",
+"display_name": "Hoz de Jaca, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Hoz de Jaca"
+}
+},
+"pyr1530": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"pyr1314": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1550": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"pyr1656": {
+"addresstype": "village",
+"display_name": "Molló, Ripollès, Girona, Catalunya, 17868, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Molló",
+"name:ca": "Molló"
+}
+},
+"pyr1475": {
+"addresstype": "village",
+"display_name": "Montanui, Ribagorça, Osca, Aragó, 22487, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Montanuy / Montanui",
+"name:ca": "Montanui"
+}
+},
+"pyr1014": {
+"addresstype": "village",
+"display_name": "Aísa, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Aísa"
+}
+},
+"pyr1569": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1799": {
+"addresstype": "village",
+"display_name": "Louvie-Soubiron, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Louvie-Soubiron",
+"name:fr": "Louvie-Soubiron"
+}
+},
+"pyr1673": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr1571": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1555": {
+"addresstype": "city_district",
+"display_name": "Tella-Sin, Sobrarb, Osca, Aragó, 22364, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Tella-Sin"
+}
+},
+"pyr1728": {
+"addresstype": "village",
+"display_name": "Gistaín/Chistén, Sobrarb, Osca, Aragó, 22367, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gistaín/Chistén"
+}
+},
+"pyr1658": {
+"addresstype": "village",
+"display_name": "Vilallonga de Ter, Ripollès, Girona, Catalunya, 17869, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vilallonga de Ter",
+"name:ca": "Vilallonga de Ter"
+}
+},
+"pyr1221": {
+"addresstype": "city",
+"display_name": "Valle de Hecho, Jacetània, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Valle de Hecho"
+}
+},
+"pyr1543": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"pyr1789": {
+"addresstype": "village",
+"display_name": "Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65200, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Bagnères-de-Bigorre",
+"name:ca": "Banhèras-de-Bigòrra",
+"name:fr": "Bagnères-de-Bigorre"
+}
+},
+"pyr1513": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"pyr1144": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1194": {
+"addresstype": "village",
+"display_name": "Lés, Vall d'Aran, Lleida, Catalunya, 25540, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Les",
+"name:ca": "Lés",
+"name:fr": "Les"
+}
+},
+"pyr990": {
+"addresstype": "municipality",
+"display_name": "Canillo, AD100, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Canillo",
+"name:ca": "Canillo"
+}
+},
+"pyr1079": {
+"addresstype": "village",
+"display_name": "Torla-Ordesa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Torla-Ordesa"
+}
+},
+"pyr1618": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1580": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1220": {
+"addresstype": "village",
+"display_name": "Alins, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alins",
+"name:ca": "Alins"
+}
+},
+"pyr784": {
+"addresstype": "village",
+"display_name": "Gistaín/Chistén, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gistaín/Chistén"
+}
+},
+"pyr1765": {
+"addresstype": "village",
+"display_name": "Montagut i Oix, Garrotxa, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Montagut i Oix",
+"name:ca": "Montagut i Oix"
+}
+},
+"pyr1699": {
+"addresstype": "village",
+"display_name": "Portbou, Alt Empordà, Girona, Catalunya, 17497, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Portbou",
+"name:ca": "Portbou"
+}
+},
+"pyr1768": {
+"addresstype": "village",
+"display_name": "Meranges, Cerdanya, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Meranges",
+"name:ca": "Meranges"
+}
+},
+"pyr1534": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"pyr1638": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1805": {
+"addresstype": "village",
+"display_name": "Asson, Pau, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64800, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Asson",
+"name:fr": "Asson"
+}
+},
+"pyr798": {
+"addresstype": "village",
+"display_name": "Villanúa, Jacetània, Osca, Aragó, 22870, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Villanúa"
+}
+},
+"pyr1653": {
+"addresstype": "village",
+"display_name": "Vilallonga de Ter, Ripollès, Girona, Catalunya, 17869, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vilallonga de Ter",
+"name:ca": "Vilallonga de Ter"
+}
+},
+"pyr1803": {
+"addresstype": "village",
+"display_name": "Campan, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65710, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Campan",
+"name:fr": "Campan"
+}
+},
+"pyr264": {
+"addresstype": "city_district",
+"display_name": "Valle de Bardají, Ribagorça, Osca, Aragó, 22451, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Valle de Bardají"
+}
+},
+"pyr1610": {
+"addresstype": "village",
+"display_name": "Montanui, Ribagorça, Osca, Aragó, 22487, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Montanuy / Montanui",
+"name:ca": "Montanui"
+}
+},
+"pyr1284": {
+"addresstype": "village",
+"display_name": "Vilamòs, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vilamòs",
+"name:ca": "Vilamòs"
+}
+},
+"pyr1589": {
+"addresstype": "village",
+"display_name": "Urús, Cerdanya, Girona, Catalunya, 17538, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Urús",
+"name:ca": "Urús"
+}
+},
+"pyr1202": {
+"addresstype": "village",
+"display_name": "Biescas, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Biescas"
+}
+},
+"pyr986": {
+"addresstype": "municipality",
+"display_name": "Canillo, AD100, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Canillo",
+"name:ca": "Canillo"
+}
+},
+"pyr1558": {
+"addresstype": "village",
+"display_name": "Queralbs, Ripollès, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Queralbs",
+"name:ca": "Queralbs"
+}
+},
+"pyr399": {
+"addresstype": "town",
+"display_name": "Ceret, Pirineus Orientals, Occitània, França metropolitana, 66400, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Céret",
+"name:ca": "Ceret",
+"name:fr": "Céret"
+}
+},
+"pyr1019": {
+"addresstype": "village",
+"display_name": "Bausén, Vall d'Aran, Lleida, Catalunya, 25549, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bausen",
+"name:ca": "Bausén"
+}
+},
+"pyr1709": {
+"addresstype": "village",
+"display_name": "Queralbs, Ripollès, Girona, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Queralbs",
+"name:ca": "Queralbs"
+}
+},
+"pyr1134": {
+"addresstype": "city_district",
+"display_name": "Isàvena, Ribagorça, Osca, Aragó, 22482, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Isábena",
+"name:ca": "Isàvena"
+}
+},
+"pyr788": {
+"addresstype": "city_district",
+"display_name": "Puértolas, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Puértolas"
+}
+},
+"pyr822": {
+"addresstype": "town",
+"display_name": "Viella i Mitjaran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vielha e Mijaran",
+"name:ca": "Viella i Mitjaran",
+"name:fr": "Viella"
+}
+},
+"pyr1167": {
+"addresstype": "village",
+"display_name": "Vilamòs, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vilamòs",
+"name:ca": "Vilamòs"
+}
+},
+"pyr1545": {
+"addresstype": "city_district",
+"display_name": "Plan, Sobrarb, Osca, Aragó, 22366, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Plan"
+}
+},
+"pyr1241": {
+"addresstype": "city",
+"display_name": "la Vall de Boí, Alta Ribagorça, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "la Vall de Boí",
+"name:ca": "la Vall de Boí"
+}
+},
+"pyr1528": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"pyr1190": {
+"addresstype": "village",
+"display_name": "Panticosa, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Panticosa"
+}
+},
+"pyr1696": {
+"addresstype": "village",
+"display_name": "Yésero, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Yésero"
+}
+},
+"pyr1697": {
+"addresstype": "village",
+"display_name": "Yésero, Alto Gállego, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Yésero"
+}
+},
+"pyr1622": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"ref4085": {
+"addresstype": "village",
+"display_name": "Orbaizeta, Pirinioak, Navarra, 31670, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Orbaizeta"
+}
+},
+"ref4083": {
+"addresstype": "village",
+"display_name": "Bera, Baztan-Bidasoa, Navarra, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-NA",
+"ISO3166-2-lvl4": "ES-NC",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bera",
+"name:fr": "Bera"
+}
+},
+"ref5556": {
+"addresstype": "village",
+"display_name": "Bagà, Berguedà, Barcelona, Catalunya, 08695, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-B",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bagà",
+"name:ca": "Bagà"
+}
+},
+"ref5462": {
+"addresstype": "municipality",
+"display_name": "Escaldes-Engordany, AD700, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Escaldes-Engordany",
+"name:ca": "Escaldes-Engordany"
+}
+},
+"ref5408": {
+"addresstype": "municipality",
+"display_name": "Ordino, AD300, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Ordino",
+"name:ca": "Ordino"
+}
+},
+"ref5412": {
+"addresstype": "municipality",
+"display_name": "Canillo, AD100, Andorra",
+"address": {
+"country_code": "ad"
+},
+"namedetails": {
+"name": "Canillo",
+"name:ca": "Canillo"
+}
+},
+"ref6107": {
+"addresstype": "village",
+"display_name": "Louvie-Soubiron, Auloron Santa Maria, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Louvie-Soubiron",
+"name:fr": "Louvie-Soubiron"
+}
+},
+"ref7254": {
+"addresstype": "village",
+"display_name": "Saint-Lary-Soulan, Banhèras-de-Bigòrra, Alts Pirineus, Occitània, França metropolitana, 65170, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Lary-Soulan",
+"name:fr": "Saint-Lary-Soulan"
+}
+},
+"ref5847": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"ref5870": {
+"addresstype": "village",
+"display_name": "Gistaín/Chistén, Sobrarb, Osca, Aragó, 22367, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gistaín/Chistén"
+}
+},
+"ref8544": {
+"addresstype": "village",
+"display_name": "Bielsa, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Bielsa"
+}
+},
+"ref5875": {
+"addresstype": "village",
+"display_name": "Benasc, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Benasque",
+"name:ca": "Benasc"
+}
+},
+"ref9837": {
+"addresstype": "city_district",
+"display_name": "Plan, Sobrarb, Osca, Aragó, 22366, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Plan"
+}
+},
+"ref9808": {
+"addresstype": "city_district",
+"display_name": "La Fueva/A Fueba, Sobrarb, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "La Fueva/A Fueba"
+}
+},
+"ref5866": {
+"addresstype": "village",
+"display_name": "Gistaín/Chistén, Sobrarb, Osca, Aragó, 22367, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Gistaín/Chistén"
+}
+},
+"ref5840": {
+"addresstype": "village",
+"display_name": "Seira, Ribagorça, Osca, Aragó, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Seira"
+}
+},
+"ref5843": {
+"addresstype": "city_district",
+"display_name": "Plan, Sobrarb, Osca, Aragó, 22366, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Plan"
+}
+},
+"ref5536": {
+"addresstype": "village",
+"display_name": "Lles de Cerdanya, Cerdanya, Lleida, Catalunya, 25726, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lles de Cerdanya",
+"name:ca": "Lles de Cerdanya"
+}
+},
+"ref7965": {
+"addresstype": "village",
+"display_name": "Pi de Conflent, Prada, Pirineus Orientals, Occitània, França metropolitana, 66360, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Py",
+"name:ca": "Pi de Conflent",
+"name:fr": "Py"
+}
+},
+"ref5398": {
+"addresstype": "village",
+"display_name": "Lladorre, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Lladorre",
+"name:ca": "Lladorre"
+}
+},
+"ref5350": {
+"addresstype": "village",
+"display_name": "Alins, Pallars Sobirà, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Alins",
+"name:ca": "Alins"
+}
+},
+"ref4915": {
+"addresstype": "village",
+"display_name": "Santenh, Sent Gironç, Arieja, Occitània, França metropolitana, 09800, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Sentein",
+"name:ca": "Santenh",
+"name:fr": "Sentein"
+}
+},
+"ref9929": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"ref6311": {
+"addresstype": "municipality",
+"display_name": "Naut Aran, Vall d'Aran, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Naut Aran"
+}
+},
+"ref10273": {
+"addresstype": "village",
+"display_name": "Vilaller, Alta Ribagorça, Lleida, Catalunya, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-L",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Vilaller",
+"name:ca": "Vilaller"
+}
+},
+"ref5999": {
+"addresstype": "city",
+"display_name": "Rabós, Alt Empordà, Girona, Catalunya, 17754, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-GI",
+"ISO3166-2-lvl4": "ES-CT",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Rabós",
+"name:ca": "Rabós"
+}
+},
+"ref7628": {
+"addresstype": "village",
+"display_name": "Castell de Vernet, Prada, Pirineus Orientals, Occitània, França metropolitana, 66820, França",
+"address": {
+"ISO3166-2-lvl6": "FR-66",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Casteil",
+"name:ca": "Castell de Vernet",
+"name:fr": "Casteil"
+}
+},
+"pyr694": {
+"addresstype": "village",
+"display_name": "Sauveterre-de-Comminges, Sent-Gaudenç, Alta Garona, Occitània, França metropolitana, 31510, França",
+"address": {
+"ISO3166-2-lvl6": "FR-31",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Sauveterre-de-Comminges",
+"name:fr": "Sauveterre-de-Comminges"
+}
+},
+"ref7573": {
+"addresstype": "village",
+"display_name": "Larcat, Foix, Arieja, Occitània, França metropolitana, 09310, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Larcat",
+"name:fr": "Larcat"
+}
+},
+"ref3459": {
+"addresstype": "village",
+"display_name": "Aulús, Sent Gironç, Arieja, Occitània, França metropolitana, 09140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Aulus-les-Bains",
+"name:ca": "Aulús",
+"name:fr": "Aulus-les-Bains"
+}
+},
+"ref6753": {
+"addresstype": "village",
+"display_name": "Gasòst, Argelèrs-de-Gasòst, Alts Pirineus, Occitània, França metropolitana, 65100, França",
+"address": {
+"ISO3166-2-lvl6": "FR-65",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Gazost",
+"name:ca": "Gasòst",
+"name:fr": "Gazost"
+}
+},
+"ref5266": {
+"addresstype": "village",
+"display_name": "La Fajòla, Limós, Aude, Occitània, França metropolitana, 11140, França",
+"address": {
+"ISO3166-2-lvl6": "FR-11",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "La Fajolle",
+"name:ca": "La Fajòla",
+"name:fr": "La Fajolle"
+}
+},
+"ref8651": {
+"addresstype": "village",
+"display_name": "Artigue, Sent-Gaudenç, Alta Garona, Occitània, França metropolitana, 31110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-31",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Artigue",
+"name:fr": "Artigue"
+}
+},
+"ref3741": {
+"addresstype": "village",
+"display_name": "Merenç, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Mérens-les-Vals",
+"name:ca": "Merenç",
+"name:fr": "Mérens-les-Vals"
+}
+},
+"ref7416": {
+"addresstype": "city",
+"display_name": "Caychax-et-Senconac, Foix, Arieja, Occitània, França metropolitana, 09250, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Caychax-et-Senconac"
+}
+},
+"ref4900": {
+"addresstype": "village",
+"display_name": "Ansó, Jacetània, Osca, Aragó, 22728, Espanya",
+"address": {
+"ISO3166-2-lvl6": "ES-HU",
+"ISO3166-2-lvl4": "ES-AR",
+"country_code": "es"
+},
+"namedetails": {
+"name": "Ansó"
+}
+},
+"pyr1427": {
+"addresstype": "village",
+"display_name": "Melles, Sent-Gaudenç, Alta Garona, Occitània, França metropolitana, 31440, França",
+"address": {
+"ISO3166-2-lvl6": "FR-31",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Melles",
+"name:fr": "Melles"
+}
+},
+"pyr1391": {
+"addresstype": "village",
+"display_name": "Asson, Pau, Pirineus Atlàntics, Nova Aquitània, França metropolitana, 64800, França",
+"address": {
+"ISO3166-2-lvl6": "FR-64",
+"ISO3166-2-lvl4": "FR-NAQ",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Asson",
+"name:fr": "Asson"
+}
+},
+"pyr1493": {
+"addresstype": "village",
+"display_name": "Ascou, Foix, Arieja, Occitània, França metropolitana, 09110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Ascou",
+"name:fr": "Ascou"
+}
+},
+"pyr539": {
+"addresstype": "city",
+"display_name": "Bonac e Irasenh, Sent Gironç, Arieja, Occitània, França metropolitana, 09800, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Bonac-Irazein",
+"name:ca": "Bonac e Irasenh",
+"name:fr": "Bonac-Irazein"
+}
+},
+"ref6042": {
+"addresstype": "village",
+"display_name": "Saint-Lary, Sent Gironç, Arieja, Occitània, França metropolitana, 09800, França",
+"address": {
+"ISO3166-2-lvl6": "FR-09",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Saint-Lary",
+"name:fr": "Saint-Lary"
+}
+},
+"pyr517": {
+"addresstype": "village",
+"display_name": "Artigue, Sent-Gaudenç, Alta Garona, Occitània, França metropolitana, 31110, França",
+"address": {
+"ISO3166-2-lvl6": "FR-31",
+"ISO3166-2-lvl4": "FR-OCC",
+"country_code": "fr"
+},
+"namedetails": {
+"name": "Artigue",
+"name:fr": "Artigue"
+}
+}
+}

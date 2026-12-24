@@ -98,7 +98,7 @@ def build():
         t=tr.get(str(n)) or {}
         r['type']=TYPE.get(n,r['type'])
         r['type']={'cabane ouverte':'non gardé'}.get(r['type'],r['type'])
-        r['description_translations']={a:t[a].strip() for a in ('ca','es','en') if (t.get(a) or '').strip()}
+        r['description_translations']={a:t[a].strip() for a in ('ca','es','en','eu') if (t.get(a) or '').strip()}
         r['info_comp']=ic; r['name']=html.unescape(re.sub(r'\s+',' ',r['name'])).strip()
         s=html.unescape(re.sub(r'\s+',' ',r.get('surname') or '')).strip(); r['surname']=s if s and norm(s)!=norm(r['name']) else None
         reg,dep=next((p for p in (place(k) for k in ks) if p[0]),(None,None))

@@ -21,6 +21,9 @@ Només fa servir la biblioteca estàndard de Python i no es connecta enlloc.
 | `construeix.py` | Ho ajunta tot i escriu el catàleg. |
 | `canvis_2026_12.json` | Resultat: què surt i quins enllaços canvien de refugi. El fa servir la migració del backend. |
 
+## Refugis d'emergència
+Tenen el tipus `emergence` els refugis amb un enllaç de la FEEC (`feec.cat`) i dos de la UEC: el Mataró (Jardí Mataró) i el de Baborte (Cinquantenari). Són 7 en total. La regla és a `construeix.py`.
+
 ## Com s'han fet els textos
 Els han escrit, traduït i revisat agents de Claude (Anthropic) amb les fonts al davant; els casos dubtosos s'han decidit un per un.
 1. Per a cada refugi es recullen tots els textos originals de les seves fonts (no la descripció anterior, que ja havia perdut dades).

@@ -11,6 +11,8 @@ KEYS=['manque_un_mur','cheminee','poele','couvertures','latrines','bois','eau','
 # correccions comprovades a mà amb les fonts i el model d'elevacions
 FIX={535:dict(poele=1,cheminee=0),867:dict(cheminee=0),1138:dict(poele=1,cheminee=0),1162:dict(poele=1,cheminee=0),1389:dict(poele=1,cheminee=0)}
 NAME={53:('Cabane de Boutas','Orri de Boutas'),1431:('Cabane de la Jasse de Bretounels','Orri de Bretounels'),1049:('Refuge Bordes de Licierte','Cabaña de Bordas de Lisiert'),1352:("Cabane de l'Orri (Soussouéou)",'Cabane des Québots')}; COORD={53:'ref7294'}; TYPE={53:'non gardé',1431:'non gardé',1470:'non gardé',33:'cabane ouverte mais ocupee par le berger l ete',96:'orri'}
+# Refugis d'emergència: tots els que tenen fitxa a la FEEC (feec.cat) i aquests dos de la UEC (decisió del PO, 25/12/2026).
+EMERGENCIA={'https://www.refuges.info/point/4929/cabane-non-gardee/refuge-Mataro/','https://www.refuges.info/point/5345/cabane-non-gardee/refuge-de-Baborte-del-Cinquantenari/'}
 POS={343:(42.813181,-0.283667),824:(42.6791,0.35644),1049:(42.653608,0.341314)}
 REGIO={918:('Jujols','Pyrénées-Orientales')}   # els duplicats que absorbeix estaven mal situats
 ALT={699:2123,1134:1160,1207:1845,1540:350}
@@ -107,6 +109,7 @@ def build():
         foreign=dep0 in ('Aragón','Catalunya','Andorra','Navarra',None)
         r['departement']=dep or dep0; r['region']=(reg or reg0) if (foreign or not reg0 or split) else reg0
         o={}
+        if any('feec.cat/' in l or l in EMERGENCIA for l in r['links']): r['type']='emergence'
         for a in ('name','surname','coord','altitude','places','type','description','description_translations','info_comp','info_couchage','info_eau','links','modified_at','region','departement'):
             if a in ('info_couchage','info_eau') and not r.get(a): continue
             o[a]=r.get(a)
